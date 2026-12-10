@@ -1,1 +1,25 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L2,s01f06,27766,Car,B,D,2,E2,chinh,co,T,Ha day 0.34m ve khop mat duong LiDAR,co
+2,L2,s01f06,27772,Car,B,D,2,E2,chinh,co,T,Ha day 0.40m ve khop mat duong LiDAR,co
+2,L2,s01f06,27968,Truck,B,D,2,E2,chinh,co,T,Ha day 0.45m ve khop mat duong LiDAR,co
+2,L2,s01f06,27972,Cyclist,B,D,2,E2,chinh,co,T,Ha day 0.88m ve khop mat duong LiDAR,co
+2,L2,s01f06,27972,Cyclist,B,D,2,E3,chinh,co,T,Noi chieu dai tu 0.89m len khoang chuan Cyclist,co
+2,L2,s01f06,27973,Cyclist,B,D,2,E3,chinh,co,T,Noi chieu dai tu 1.09m len khoang chuan Cyclist,co
+2,L2,s01f07,27818,Car,B,D,2,E2,chinh,co,T,Ha day 0.55m ve khop mat duong LiDAR,co
+2,L2,s01f07,27821,Car,B,D,2,E2,chinh,co,T,Ha day 0.82m ve khop mat duong LiDAR,co
+2,L2,s01f07,27822,Car,B,D,2,E2,chinh,co,T,Ha day 0.40m ve khop mat duong LiDAR,co
+2,L2,s01f07,27974,Cyclist,B,D,2,E3,chinh,co,T,Noi chieu dai tu 1.09m len khoang chuan Cyclist,co
+2,L2,s01f07,27975,Cyclist,B,D,2,E2,chinh,co,T,Ha day 0.78m ve khop mat duong LiDAR,co
+2,L2,s01f08,27839,Car,B,D,2,E2,chinh,co,T,Ha day 0.44m ve khop mat duong LiDAR,co
+2,L2,s01f08,27843,Car,B,D,2,E3,chinh,co,T,Thu chieu rong/cao Car ve khoang chuan SIZES,co
+2,L2,s01f08,27844,Car,B,D,2,E2,chinh,co,T,Ha day 0.67m ve khop mat duong LiDAR,co
+2,L2,s01f08,27851,Car,B,D,2,E2,chinh,co,T,Ha day 0.58m ve khop mat duong LiDAR,co
+2,L2,s01f08,27851,Car,B,D,2,E3,chinh,co,T,Thu chieu rong Car ve khoang chuan SIZES,co
+2,L2,s01f08,27978,Cyclist,B,D,2,E3,chinh,co,T,Noi chieu dai tu 1.11m len khoang chuan Cyclist,co
+2,L2,s01f08,27979,Cyclist,B,D,2,E3,chinh,co,T,Noi chieu dai tu 1.11m len khoang chuan Cyclist,co
+2,L2,s01f09,27875,Cyclist,B,D,2,E2,chinh,co,T,Ha day 0.42m ve khop mat duong LiDAR,co
+2,L2,s01f09,27881,Car,B,D,2,E2,chinh,co,T,Ha day 0.35m ve khop mat duong LiDAR,co
+2,L2,s01f10,27901,Car,B,D,2,E3,chinh,co,T,Noi chieu dai Car tu 2.70m len khoang chuan SIZES,co
+2,L2,s01f10,27922,Car,B,D,2,E2,chinh,co,T,Ha day 0.35m ve khop mat duong LiDAR,co
+2,L2,s01f10,27929,Car,B,D,2,E2,chinh,co,T,Ha day 0.45m ve khop mat duong LiDAR,co
+2,L2,s01f11,27955,Pedestrian,B,D,2,E2,chinh,co,T,Ha day 0.49m ve khop mat duong LiDAR,co

@@ -35,4 +35,3 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L2,s01f11,27949,Pedestrian,B,D,3,E6,chinh,co,T,Xoa box ma con sot sau K1
 1,L2,s01f11,,Bus,B,D,3,E5,nang,co,T,Thieu box xe bus (K2 them id 27981)
 1,L2,s01f11,27955,Pedestrian,B,D,3,E1,nang,co,T,Nguoc dau 174 deg con sot sau K1
-
