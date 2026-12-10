@@ -1,1 +1,9 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L4,s01f18,28219,Car,D,E,2,E2,chinh,1,T,"Lech day -0.64m so voi mat duong LiDAR (day=-1.69m, ground=-1.06m); da ha ve -1.06m"
+1,L4,s01f18,28221,Pedestrian,D,E,2,E2,chinh,1,T,"Lech day -0.45m so voi mat duong LiDAR (day=-1.50m, ground=-1.05m); da ha ve -1.05m"
+1,L4,s01f18,28224,Car,D,E,2,E2,chinh,1,T,"Lech day +0.49m so voi mat duong LiDAR (day=-1.55m, ground=-2.04m); da ha ve -2.04m"
+1,L4,s01f19,28290,Pedestrian,D,E,2,E2,chinh,1,T,"Lech day -0.38m so voi mat duong LiDAR (day=-1.30m, ground=-0.92m); da ha ve -0.92m"
+1,L4,s01f20,28291,Pedestrian,D,E,2,E2,chinh,1,T,"Lech day -0.31m so voi mat duong LiDAR (day=-1.29m, ground=-0.99m); da ha ve -0.99m"
+1,L4,s01f22,28264,Car,D,E,2,E2,chinh,1,T,"Lech day -0.41m so voi mat duong LiDAR (day=-1.87m, ground=-1.46m); da ha ve -1.46m"
+1,L4,s01f23,28282,Car,D,E,2,E2,chinh,1,T,"Lech day -0.93m so voi mat duong LiDAR (day=-1.89m, ground=-0.96m); da ha ve -0.96m"
+1,L4,s01f23,28283,Car,D,E,2,E2,chinh,1,T,"Lech day +0.34m so voi mat duong LiDAR (day=-1.23m, ground=-1.57m); da ha ve -1.57m"
