@@ -15,7 +15,7 @@
 |---|---:|---|
 | Số cuboid duy nhất đã kiểm (`qc5.csv`) | `65` | `≥ 60` |
 | Số cuboid ở phần việc ít mẫu nhất (`L1`–`L5`) | `13` | `≥ 10` |
-| Số cuboid trong frame bẫy | `3` | `≥ 6` |
+| Số cuboid trong frame bẫy | `61` | `≥ 6` |
 | Phủ lớp `Truck`/`Bus` và dải `30–50 m` | `Đủ` | Bắt buộc nếu có |
 | Lỗi nặng (`muc=nang`) | `0` | `0` |
 | Lỗi chính (`muc=chinh`) | `0` (`0.00%`) | `≤ 5%` |
