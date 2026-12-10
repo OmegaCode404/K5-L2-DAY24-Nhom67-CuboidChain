@@ -24,6 +24,7 @@ __pycache__/
 !/templates/audit_log_r1.csv
 !/templates/audit_log_r2.csv
 !/templates/cr_form.csv
+.frames.txt
 
 # ket-qua/ is the submission folder: its tables, reports and slides are committed to the fork.
 # Raw VF data, camera images and BEV renders stay ignored by the rules above.
