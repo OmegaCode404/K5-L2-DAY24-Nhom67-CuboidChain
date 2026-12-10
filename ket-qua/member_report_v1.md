@@ -19,15 +19,15 @@ Công thức theo `RUBRIC.md`:
 - `Tỷ lệ đạt = clamp((số_v2 − số_v1) / (mục_tiêu − số_v1), 0, 1)` *(giữ nguyên, xấu đi hoặc thiếu số liệu tính là `0`)*.
 - `Điểm cải thiện nhóm = 7 × trung bình tỷ lệ đạt của tất cả thành viên`.
 
-*(Chạy `python local/calc_e_reports.py score --member A:... --member B:... ...` để tự động tính bảng này.)*
+*(Chạy công cụ tính điểm của nhóm sau khi nhập số liệu từng thành viên; ghi kết quả theo tên đầy đủ trong bảng.)*
 
-| Bí danh | Phần việc | Chỉ số & đơn vị | Số Vòng 1 (`v1`) | Mục tiêu (`target`) | Số Vòng 2 (`v2`) | Tỷ lệ đạt (`0.00`–`1.00`) | Ghi chú chênh lệch (`v2 - v1`) |
+| Thành viên | Phần việc | Chỉ số & đơn vị | Số Vòng 1 (`v1`) | Mục tiêu (`target`) | Số Vòng 2 (`v2`) | Tỷ lệ đạt (`0.00`–`1.00`) | Ghi chú chênh lệch (`v2 - v1`) |
 |---|---|---|---:|---:|---:|---:|---|
-| **A** | L1 | Lỗi / 10 hộp | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` |
-| **B** | L2 | Lỗi / 10 hộp | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` |
-| **C** | L3 | Lỗi / 10 hộp | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` |
-| **D** | L4 | Lỗi / 10 hộp | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` |
-| **E** | L5 | Lỗi / 10 hộp | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` |
+| **Vũ Minh Châu** | L1 | Lỗi / 10 hộp | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` |
+| **Bùi Công Đạt** | L2 | Lỗi / 10 hộp | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` |
+| **Chu Việt Hùng** | L3 | Lỗi / 10 hộp | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` |
+| **Trần Quang Vinh** | L4 | Lỗi / 10 hộp | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` |
+| **Phạm Công Bằng** | L5 | Lỗi / 10 hộp | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` |
 
 - **Trung bình tỷ lệ đạt của nhóm:** `0.0000`
 - **Điểm cải thiện dự kiến (`7 × trung bình`):** `0.00 / 7.00`
@@ -37,11 +37,11 @@ Công thức theo `RUBRIC.md`:
 ## 3. Giải thích bối cảnh số đo Vòng 2
 
 1. **Đổi chỗ người kiểm `K1 ↔ K2` giữa Vòng 1 và Vòng 2:**
-   - `L1` (Tác giả `A`): Vòng 1 `K1=B, K2=C` → Vòng 2 `K1=C, K2=B`
-   - `L2` (Tác giả `B`): Vòng 1 `K1=C, K2=D` → Vòng 2 `K1=D, K2=C`
-   - `L3` (Tác giả `C`): Vòng 1 `K1=D, K2=E` → Vòng 2 `K1=E, K2=D`
-   - `L4` (Tác giả `D`): Vòng 1 `K1=E, K2=A` → Vòng 2 `K1=A, K2=E`
-   - `L5` (Tác giả `E`): Vòng 1 `K1=A, K2=B` → Vòng 2 `K1=B, K2=A`
+   - `L1` (Tác giả Vũ Minh Châu): Vòng 1 K1 Bùi Công Đạt, K2 Chu Việt Hùng → Vòng 2 K1 Chu Việt Hùng, K2 Bùi Công Đạt.
+   - `L2` (Tác giả Bùi Công Đạt): Vòng 1 K1 Chu Việt Hùng, K2 Trần Quang Vinh → Vòng 2 K1 Trần Quang Vinh, K2 Chu Việt Hùng.
+   - `L3` (Tác giả Chu Việt Hùng): Vòng 1 K1 Trần Quang Vinh, K2 Phạm Công Bằng → Vòng 2 K1 Phạm Công Bằng, K2 Trần Quang Vinh.
+   - `L4` (Tác giả Trần Quang Vinh): Vòng 1 K1 Phạm Công Bằng, K2 Vũ Minh Châu → Vòng 2 K1 Vũ Minh Châu, K2 Phạm Công Bằng.
+   - `L5` (Tác giả Phạm Công Bằng): Vòng 1 K1 Vũ Minh Châu, K2 Bùi Công Đạt → Vòng 2 K1 Bùi Công Đạt, K2 Vũ Minh Châu.
 2. **Tác động của cổng QC (`ket-qua/checks.py`) và `guideline_v1.md`:**
    - Số cờ tự động bắt được ở lượt `T` trước khi chuyền sang `K1`: `...` cờ (đã sửa `...`, giữ lại có lý do `...`).
    - Thay đổi quy tắc đã duyệt trong `cr_form.csv`: *(liệt kê mã CR áp dụng ở Vòng 2)*.
@@ -51,10 +51,10 @@ Công thức theo `RUBRIC.md`:
 
 ## 4. Tự đánh giá của từng thành viên (không xếp hạng người kiểm)
 
-| Bí danh | Việc làm tốt nhất ở Vòng 2 (kèm số liệu) | Điểm cần rút kinh nghiệm |
+| Thành viên | Việc làm tốt nhất ở Vòng 2 (kèm số liệu) | Điểm cần rút kinh nghiệm |
 |---|---|---|
-| **A** | *(VD: giảm lỗi X từ ... xuống ... ca trên L1)* | *(Ghi ngắn gọn có số)* |
-| **B** | *(Điền số liệu)* | *(Ghi ngắn gọn có số)* |
-| **C** | *(Điền số liệu)* | *(Ghi ngắn gọn có số)* |
-| **D** | *(Điền số liệu)* | *(Ghi ngắn gọn có số)* |
-| **E** | *(Điền số liệu)* | *(Ghi ngắn gọn có số)* |
+| **Vũ Minh Châu** | *(Điền số liệu trên L1)* | *(Ghi ngắn gọn có số)* |
+| **Bùi Công Đạt** | *(Điền số liệu trên L2)* | *(Ghi ngắn gọn có số)* |
+| **Chu Việt Hùng** | *(Điền số liệu trên L3)* | *(Ghi ngắn gọn có số)* |
+| **Trần Quang Vinh** | *(Điền số liệu trên L4)* | *(Ghi ngắn gọn có số)* |
+| **Phạm Công Bằng** | *(Điền số liệu trên L5)* | *(Ghi ngắn gọn có số)* |

@@ -27,6 +27,12 @@
 
 ## Changelog v0 → v1
 
-- **Chưa có thay đổi quy tắc được duyệt.** `ket-qua/cr_form.csv` hiện có DX-01–DX-03 ở trạng thái `cho_duyet`; các đề xuất làm rõ quy tắc nhưng chưa có ca audit thực địa minh họa. `audit_log_r1.csv` hiện chỉ có header.
-- Vì chưa có CR được duyệt, v1 giữ nguyên toàn bộ Rule ID và ngưỡng của v0. Không áp dụng thay đổi ngoài quy trình.
-- Trạng thái: chờ nhóm/Coach xem xét DX-01–DX-03; chỉ cập nhật quy tắc và changelog khi CR có quyết định duyệt cùng người duyệt.
+- **Quy tắc đang hiệu lực:** giữ nguyên toàn bộ Rule ID và ngưỡng của v0. Chưa có đề xuất nào được duyệt để áp dụng vào vòng 2.
+
+| CR | Rule | Nội dung đề xuất (chưa hiệu lực) | Trạng thái |
+| --- | --- | --- | --- |
+| DX-01 | R-N67-01 | Làm rõ xử lý hộp dưới 5 điểm khi camera không xác nhận rõ; ghi số điểm và chuyển phân xử. | `cho_duyet` |
+| DX-02 | R-N67-02 | Ghi rõ công thức tính sai số yaw vòng tròn quanh 0°/360°. | `cho_duyet` |
+| DX-03 | R-N67-05 | Tách mục tiêu sai số ±5%/±10% khỏi ngưỡng gắn E3 >15% hoặc ngoài khoảng tham chiếu. | `cho_duyet` |
+
+`audit_log_r1.csv` hiện chỉ có header, nên các CR trên chưa có ca audit thực địa minh họa. Chỉ chuyển đề xuất thành quy tắc hiệu lực sau khi `cr_form.csv` ghi `da_duyet` và người duyệt; khi đó cập nhật changelog bằng mã CR và quyết định tương ứng.
