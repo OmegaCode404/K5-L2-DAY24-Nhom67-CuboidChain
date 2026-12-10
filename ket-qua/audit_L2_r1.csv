@@ -1,0 +1,40 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L2,s01f06,27766,Car,B,C,2,E2,chinh,1,T,Lech day +0.34m so voi mat duong LiDAR (ground=-1.88m); da ha ve -1.88m
+1,L2,s01f06,27772,Car,B,C,2,E2,chinh,1,T,Lech day +0.40m so voi mat duong LiDAR (ground=-1.59m); da ha ve -1.59m
+1,L2,s01f06,27792,Cyclist,B,C,2,E2,chinh,1,T,Lech day +1.28m so voi mat duong LiDAR (ground=-2.31m); da ha ve -2.31m
+1,L2,s01f06,27800,Pedestrian,B,C,2,E3,chinh,1,T,"Kich thuoc (1.65,0.78,1.82) ngoai nguong Pedestrian; da chinh ve (0.97,0.78,1.82)"
+1,L2,s01f06,27968,Truck,B,C,2,E3,chinh,1,T,"Kich thuoc (6.32,2.99,2.84) ngoai nguong Truck; da chinh ve (6.32,2.81,2.84)"
+1,L2,s01f06,27968,Truck,B,C,2,E2,chinh,1,T,Lech day +0.45m so voi mat duong LiDAR (ground=-1.86m); da ha ve -1.86m
+1,L2,s01f07,27810,Car,B,C,2,E2,chinh,1,T,Lech day +0.61m so voi mat duong LiDAR (ground=-2.11m); da ha ve -2.11m
+1,L2,s01f07,27818,Car,B,C,2,E2,chinh,1,T,Lech day +0.55m so voi mat duong LiDAR (ground=-2.27m); da ha ve -2.27m
+1,L2,s01f07,27821,Car,B,C,2,E2,chinh,1,T,Lech day +0.82m so voi mat duong LiDAR (ground=-2.35m); da ha ve -2.35m
+1,L2,s01f07,27822,Car,B,C,2,E2,chinh,1,T,Lech day +0.40m so voi mat duong LiDAR (ground=-1.64m); da ha ve -1.64m
+1,L2,s01f07,27831,Pedestrian,B,C,2,E3,chinh,1,T,"Kich thuoc (1.17,0.67,1.77) ngoai nguong Pedestrian; da chinh ve (0.97,0.67,1.77)"
+1,L2,s01f07,27831,Pedestrian,B,C,2,E2,chinh,1,T,Lech day -0.36m so voi mat duong LiDAR (ground=-0.68m); da ha ve -0.68m
+1,L2,s01f08,27839,Car,B,C,2,E2,chinh,1,T,Lech day +0.44m so voi mat duong LiDAR (ground=-2.28m); da ha ve -2.28m
+1,L2,s01f08,27843,Car,B,C,2,E3,chinh,1,T,"Kich thuoc (4.73,2.77,2.44) ngoai nguong Car; da chinh ve (4.73,2.27,2.27)"
+1,L2,s01f08,27844,Car,B,C,2,E2,chinh,1,T,Lech day +0.67m so voi mat duong LiDAR (ground=-2.16m); da ha ve -2.16m
+1,L2,s01f08,27849,Cyclist,B,C,2,E3,chinh,1,T,"Kich thuoc (1.74,0.46,1.68) ngoai nguong Cyclist; da chinh ve (1.74,0.46,1.68)"
+1,L2,s01f08,27849,Cyclist,B,C,2,E2,chinh,1,T,Lech day -0.40m so voi mat duong LiDAR (ground=-1.64m); da ha ve -1.64m
+1,L2,s01f08,27851,Car,B,C,2,E3,chinh,1,T,"Kich thuoc (5.76,2.68,1.87) ngoai nguong Car; da chinh ve (5.72,2.27,1.87)"
+1,L2,s01f08,27851,Car,B,C,2,E2,chinh,1,T,Lech day +0.58m so voi mat duong LiDAR (ground=-2.19m); da ha ve -2.19m
+1,L2,s01f08,27852,Car,B,C,2,E2,chinh,1,T,Lech day +0.44m so voi mat duong LiDAR (ground=-1.76m); da ha ve -1.76m
+1,L2,s01f09,27875,Cyclist,B,C,2,E2,chinh,1,T,Lech day +0.42m so voi mat duong LiDAR (ground=-1.62m); da ha ve -1.62m
+1,L2,s01f09,27878,Car,B,C,2,E3,chinh,1,T,"Kich thuoc (3.47,1.80,1.51) ngoai nguong Car; da chinh ve (3.50,1.80,1.51)"
+1,L2,s01f09,27881,Car,B,C,2,E2,chinh,1,T,Lech day +0.33m so voi mat duong LiDAR (ground=-1.61m); da ha ve -1.61m
+1,L2,s01f09,27882,Pedestrian,B,C,2,E2,chinh,1,T,Lech day +1.47m so voi mat duong LiDAR (ground=-2.33m); da ha ve -2.33m
+1,L2,s01f09,27970,Car,B,C,2,E3,chinh,1,T,"Kich thuoc (3.83,2.13,2.27) ngoai nguong Car; da chinh ve (3.83,2.13,2.27)"
+1,L2,s01f10,27901,Car,B,C,2,E3,chinh,1,T,"Kich thuoc (3.04,1.58,1.42) ngoai nguong Car; da chinh ve (3.50,1.58,1.42)"
+1,L2,s01f10,27905,Cyclist,B,C,2,E2,chinh,1,T,Lech day +0.66m so voi mat duong LiDAR (ground=-1.70m); da ha ve -1.70m
+1,L2,s01f10,27906,Car,B,C,2,E2,chinh,1,T,Lech day -1.08m so voi mat duong LiDAR (ground=-0.82m); da ha ve -0.82m
+1,L2,s01f10,27913,Car,B,C,2,E2,chinh,1,T,Lech day -0.87m so voi mat duong LiDAR (ground=-0.94m); da ha ve -0.94m
+1,L2,s01f10,27917,Car,B,C,2,E2,chinh,1,T,Lech day +0.41m so voi mat duong LiDAR (ground=-1.76m); da ha ve -1.76m
+1,L2,s01f10,27922,Car,B,C,2,E3,chinh,1,T,"Kich thuoc (3.33,1.60,1.56) ngoai nguong Car; da chinh ve (3.50,1.60,1.56)"
+1,L2,s01f10,27922,Car,B,C,2,E2,chinh,1,T,Lech day +0.35m so voi mat duong LiDAR (ground=-1.76m); da ha ve -1.76m
+1,L2,s01f10,27929,Car,B,C,2,E6,chinh,1,T,"Hop ma 1 diem LiDAR, lo lung +0.45m; da xoa"
+1,L2,s01f11,27937,Car,B,C,2,E2,chinh,1,T,Lech day -0.49m so voi mat duong LiDAR (ground=-1.59m); da ha ve -1.59m
+1,L2,s01f11,27938,Car,B,C,2,E2,chinh,1,T,Lech day -0.81m so voi mat duong LiDAR (ground=-0.90m); da ha ve -0.90m
+1,L2,s01f11,27939,Car,B,C,2,E3,chinh,1,T,"Kich thuoc (3.17,1.63,1.39) ngoai nguong Car; da chinh ve (3.50,1.63,1.39)"
+1,L2,s01f11,27941,Car,B,C,2,E2,chinh,1,T,Lech day -0.75m so voi mat duong LiDAR (ground=-1.02m); da ha ve -1.02m
+1,L2,s01f11,27949,Pedestrian,B,C,2,E3,chinh,1,T,"Kich thuoc (1.00,0.68,1.75) ngoai nguong Pedestrian; da chinh ve (0.97,0.68,1.75)"
+1,L2,s01f11,27955,Pedestrian,B,C,2,E2,chinh,1,T,Lech day +0.50m so voi mat duong LiDAR (ground=-1.61m); da ha ve -1.61m
