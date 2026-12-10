@@ -1,66 +1,63 @@
 qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
-QC-001,L1,s01f05,22718,Truck,21.96,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=22.0m)
-QC-002,L1,s01f05,22609,Car,31.16,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=31.2m)
-QC-003,L1,s01f05,22613,Car,35.75,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=35.8m)
-QC-004,L1,s01f05,22617,Car,38.81,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=38.8m)
-QC-005,L1,s01f05,22622,Car,49.03,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=49.0m)
-QC-006,L1,s01f05,22716,Car,45.90,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=45.9m)
-QC-007,L1,s01f05,22719,Pedestrian,41.74,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=41.7m)
-QC-008,L1,s01f05,22721,Pedestrian,41.18,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=41.2m)
-QC-009,L1,s01f05,22610,Car,14.66,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=14.7m)
-QC-010,L1,s01f05,22611,Car,5.38,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=5.4m)
-QC-011,L1,s01f05,22612,Car,14.31,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=14.3m)
-QC-012,L1,s01f05,22614,Car,20.02,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=20.0m)
-QC-013,L1,s01f05,22616,Car,16.97,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=17.0m)
-QC-014,L2,s01f11,27981,Bus,38.92,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=38.9m)
-QC-015,L2,s01f11,27936,Car,36.14,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=36.1m)
-QC-016,L2,s01f11,27946,Car,48.48,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=48.5m)
-QC-017,L2,s01f11,27955,Pedestrian,30.09,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=30.1m)
-QC-018,L2,s01f11,27934,Car,24.20,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=24.2m)
-QC-019,L2,s01f11,27935,Car,6.35,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=6.3m)
-QC-020,L2,s01f11,27939,Car,24.56,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=24.6m)
-QC-021,L2,s01f11,27940,Car,21.69,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=21.7m)
-QC-022,L2,s01f11,27943,Car,19.48,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=19.5m)
-QC-023,L2,s01f06,27968,Truck,38.60,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=38.6m)
-QC-024,L2,s01f09,27876,Truck,14.78,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=14.8m)
-QC-025,L2,s01f10,27971,Truck,24.41,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=24.4m)
-QC-026,L2,s01f06,27768,Car,43.33,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=43.3m)
-QC-027,L3,s01f17,p11,Car,35.51,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=35.5m)
-QC-028,L3,s01f17,p12,Pedestrian,33.74,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=33.7m)
-QC-029,L3,s01f17,p16,Car,32.02,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=32.0m)
-QC-030,L3,s01f17,p18,Car,37.31,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=37.3m)
-QC-031,L3,s01f17,p19,Car,47.24,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=47.2m)
-QC-032,L3,s01f17,p2,Car,34.76,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=34.8m)
-QC-033,L3,s01f17,p23,Pedestrian,41.08,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=41.1m)
-QC-034,L3,s01f17,p27,Car,31.02,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=31.0m)
-QC-035,L3,s01f17,p28,Car,30.59,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=30.6m)
-QC-036,L3,s01f17,p5,Car,46.78,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=46.8m)
-QC-037,L3,s01f17,p1,Car,8.27,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=8.3m)
-QC-038,L3,s01f17,p10,Cyclist,21.42,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=21.4m)
-QC-039,L3,s01f17,p13,Car,15.11,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=15.1m)
-QC-040,L4,s01f23,28297,Bus,13.54,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=13.5m)
-QC-041,L4,s01f23,28275,Car,49.13,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=49.1m)
-QC-042,L4,s01f23,28276,Car,41.73,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=41.7m)
-QC-043,L4,s01f23,28278,Car,38.99,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=39.0m)
-QC-044,L4,s01f23,28279,Car,36.39,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=36.4m)
-QC-045,L4,s01f23,28280,Car,46.90,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=46.9m)
-QC-046,L4,s01f23,28281,Car,35.32,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=35.3m)
-QC-047,L4,s01f23,28282,Car,46.26,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=46.3m)
-QC-048,L4,s01f23,28284,Cyclist,38.87,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=38.9m)
-QC-049,L4,s01f23,28285,Cyclist,41.74,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=41.7m)
-QC-050,L4,s01f23,28286,Car,44.47,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=44.5m)
-QC-051,L4,s01f23,28287,Car,49.00,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=49.0m)
-QC-052,L4,s01f23,28269,Car,6.33,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=6.3m)
-QC-053,L5,s01f29,26563,Car,40.81,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=40.8m)
-QC-054,L5,s01f29,26564,Car,48.26,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=48.3m)
-QC-055,L5,s01f29,26565,Car,34.52,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=34.5m)
-QC-056,L5,s01f29,26566,Cyclist,43.86,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=43.9m)
-QC-057,L5,s01f29,26567,Cyclist,35.59,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=35.6m)
-QC-058,L5,s01f29,26568,Cyclist,41.01,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=41.0m)
-QC-059,L5,s01f29,26569,Cyclist,38.66,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=38.7m)
-QC-060,L5,s01f29,26570,Cyclist,40.31,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=40.3m)
-QC-061,L5,s01f29,26572,Cyclist,30.34,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=30.3m)
-QC-062,L5,s01f29,26577,Cyclist,31.52,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=31.5m)
-QC-063,L5,s01f29,26578,Car,38.86,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=38.9m)
-QC-064,L5,s01f29,26580,Cyclist,30.82,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=30.8m)
-QC-065,L5,s01f29,26581,Cyclist,36.11,dat,,,R-N67-03,0,Kiem tra 3D dat trong 50m (dist=36.1m)
+Q01,L1,s01f00,22466,Car,40.0,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q02,L1,s01f01,22503,Car,30.8,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q03,L1,s01f01,22644,Car,40.2,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q04,L1,s01f01,22651,Car,0.1,±15%,E6,chinh,bang_loi_E6,,"Hop Car dat dung vi tri xe ego (0,1 m); khong camera nao thay vat; cung loi o ca 6 frame L1"
+Q05,L1,s01f02,22665,Pedestrian,13.8,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q06,L1,s01f03,22555,Car,15.2,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q07,L1,s01f03,22684,Truck,18.9,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q08,L1,s01f03,22687,Pedestrian,19.7,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q09,L1,s01f04,22589,Car,21.4,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q10,L1,s01f04,22711,Pedestrian,29.3,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q11,L1,s01f05,22618,Car,26.2,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q12,L1,s01f05,22719,Pedestrian,41.7,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q13,L2,s01f06,27778,Car,19.5,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q14,L2,s01f06,27794,Car,23.7,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q15,L2,s01f06,27973,Cyclist,26.3,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q16,L2,s01f07,27805,Car,18.1,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q17,L2,s01f07,27806,Car,24.4,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q18,L2,s01f07,27808,Car,18.7,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q19,L2,s01f07,27974,Cyclist,31.2,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q20,L2,s01f08,27836,Car,12.2,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q21,L2,s01f09,n1,Pedestrian,36.8,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q22,L2,s01f10,27901,Car,18.1,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q23,L2,s01f10,27902,Car,46.7,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q24,L2,s01f10,27921,Car,37.7,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q25,L2,s01f10,27922,Car,36.7,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q26,L3,s01f12,p17,Pedestrian,7.7,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q27,L3,s01f12,p2,Car,22.2,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q28,L3,s01f12,p9,Car,19.6,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q29,L3,s01f13,p11,Car,35.0,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q30,L3,s01f13,p24,Car,37.2,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q31,L3,s01f13,p5,Car,20.6,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q32,L3,s01f14,b1,Bus,29.2,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q33,L3,s01f15,p10,Car,44.0,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q34,L3,s01f15,p27,Car,34.8,±15%,E6,chinh,bang_loi_E6,,"Chi 20 diem nam thanh mot vet o mep hop (v -1,0..-0,8), cao toi 1,3 m dung bang ngon hang cay; cam05 chi thay hang cay"
+Q35,L3,s01f17,p16,Car,32.0,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q36,L3,s01f17,p18,Car,37.3,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q37,L3,s01f17,p23,Pedestrian,41.1,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q38,L3,s01f17,p5,Car,46.8,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q39,L4,s01f19,28227,Car,9.7,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q40,L4,s01f19,28232,Car,49.3,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q41,L4,s01f20,28239,Car,30.4,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q42,L4,s01f20,28245,Car,18.7,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q43,L4,s01f21,28250,Car,7.2,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q44,L4,s01f21,28257,Car,29.9,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q45,L4,s01f22,28300,Cyclist,28.7,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q46,L4,s01f23,28269,Car,6.3,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q47,L4,s01f23,28272,Car,19.4,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q48,L4,s01f23,28275,Car,49.1,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q49,L4,s01f23,28284,Cyclist,38.9,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q50,L4,s01f23,28285,Cyclist,41.7,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q51,L5,s01f25,26453,Car,32.4,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q52,L5,s01f25,26462,Cyclist,21.9,±15%,E6,chinh,bang_loi_E6,,Cyclist nhung cam09 chi thay cot soc tren via he; khong co xe dap
+Q53,L5,s01f26,26487,Cyclist,13.1,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q54,L5,s01f27,26501,Car,25.8,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q55,L5,s01f27,26519,Cyclist,33.3,±15%,E6,chinh,bang_loi_E6,,Cyclist nhung cam06 chi thay than cay va hang cay
+Q56,L5,s01f27,26523,Cyclist,32.9,±15%,E6,chinh,bang_loi_E6,,"Cyclist nam tren than mot xe con dang do (cam01/cam06), khong co xe dap"
+Q57,L5,s01f28,26544,Cyclist,31.1,±15%,E6,chinh,bang_loi_E6,,"Cyclist nam tren thung xe tai (cam05/cam06), khong co xe dap"
+Q58,L5,s01f28,26550,Cyclist,13.9,±15%,E6,chinh,bang_loi_E6,,Cyclist nhung cam07/cam08 chi thay than cay va bui cay
+Q59,L5,s01f28,26557,Car,20.0,±15%,,,,,Dat: doi chieu LiDAR (day/kich thuoc/huong) va camera khop vat that
+Q60,L5,s01f29,26570,Cyclist,40.3,±15%,E6,chinh,bang_loi_E6,,Cyclist nhung cam01/cam06 chi thay cay va bien bao
+Q61,L5,s01f29,26581,Cyclist,36.1,±15%,E6,chinh,bang_loi_E6,,"Cyclist nhung cam06 chi thay cay; ben duoi la xe dap cong cong dang do, khong co nguoi"
+Q62,L5,s01f29,26592,Car,41.8,±15%,E6,chinh,bang_loi_E6,,"Car nhung cam01/cam03/cam07 thay bai xe dap cong cong sau hang cay, khong co o to"

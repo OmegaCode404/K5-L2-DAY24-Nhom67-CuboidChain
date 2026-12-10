@@ -35,70 +35,95 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L2,s01f11,27949,Pedestrian,B,D,3,E6,chinh,co,T,Xoa box ma con sot sau K1
 1,L2,s01f11,,Bus,B,D,3,E5,nang,co,T,Thieu box xe bus (K2 them id 27981)
 1,L2,s01f11,27955,Pedestrian,B,D,3,E1,nang,co,T,Nguoc dau 174 deg con sot sau K1
-1,L3,s01f12,p3,Car,C,D,2,E2,chinh,1,PL,Lech day -0.63m so voi mat duong LiDAR (ground=-0.95m); da ha ve -0.95m
-1,L3,s01f12,p6,Car,C,D,2,E3,chinh,1,PL,"Kich thuoc (3.57,1.52,1.41) ngoai nguong Car; da chinh ve (3.57,1.56,1.41)"
-1,L3,s01f12,p7,Car,C,D,2,E2,chinh,1,PL,Lech day -0.88m so voi mat duong LiDAR (ground=-0.93m); da ha ve -0.93m
-1,L3,s01f12,p9,Car,C,D,2,E2,chinh,1,PL,Lech day -0.34m so voi mat duong LiDAR (ground=-1.80m); da ha ve -1.80m
-1,L3,s01f12,p13,Cyclist,C,D,2,E2,chinh,1,PL,Lech day -0.38m so voi mat duong LiDAR (ground=-0.88m); da ha ve -0.88m
-1,L3,s01f12,p15,Pedestrian,C,D,2,E2,chinh,1,PL,Lech day +0.33m so voi mat duong LiDAR (ground=-1.75m); da ha ve -1.75m
-1,L3,s01f12,p16,Car,C,D,2,E2,chinh,1,PL,Lech day +0.40m so voi mat duong LiDAR (ground=-1.75m); da ha ve -1.75m
-1,L3,s01f12,p17,Pedestrian,C,D,2,E2,chinh,1,PL,Lech day +0.43m so voi mat duong LiDAR (ground=-1.71m); da ha ve -1.71m
-1,L3,s01f12,p21,Cyclist,C,D,2,E2,chinh,1,PL,Lech day +0.95m so voi mat duong LiDAR (ground=-1.84m); da ha ve -1.84m
-1,L3,s01f12,p24,Car,C,D,2,E2,chinh,1,PL,Lech day -0.67m so voi mat duong LiDAR (ground=-1.53m); da ha ve -1.53m
-1,L3,s01f12,p28,Cyclist,C,D,2,E2,chinh,1,PL,Lech day +0.55m so voi mat duong LiDAR (ground=-1.08m); da ha ve -1.08m
-1,L3,s01f12,p30,Cyclist,C,D,2,E3,chinh,1,PL,"Kich thuoc (1.47,0.51,1.65) ngoai nguong Cyclist; da chinh ve (1.47,0.51,1.65)"
-1,L3,s01f12,p34,Cyclist,C,D,2,E2,chinh,1,PL,Lech day -0.43m so voi mat duong LiDAR (ground=-0.79m); da ha ve -0.79m
-1,L3,s01f13,p10,Car,C,D,2,E2,chinh,1,PL,Lech day +0.93m so voi mat duong LiDAR (ground=-1.77m); da ha ve -1.77m
-1,L3,s01f13,p15,Car,C,D,2,E2,chinh,1,PL,Lech day -0.33m so voi mat duong LiDAR (ground=-0.60m); da ha ve -0.60m
-1,L3,s01f13,p16,Cyclist,C,D,2,E2,chinh,1,PL,Lech day +0.34m so voi mat duong LiDAR (ground=-1.24m); da ha ve -1.24m
-1,L3,s01f13,p18,Car,C,D,2,E2,chinh,1,PL,Lech day -0.33m so voi mat duong LiDAR (ground=-1.89m); da ha ve -1.89m
-1,L3,s01f13,p19,Car,C,D,2,E3,chinh,1,PL,"Kich thuoc (3.04,1.77,1.50) ngoai nguong Car; da chinh ve (3.50,1.77,1.50)"
-1,L3,s01f13,p19,Car,C,D,2,E2,chinh,1,PL,Lech day -0.39m so voi mat duong LiDAR (ground=-0.75m); da ha ve -0.75m
-1,L3,s01f13,p22,Car,C,D,2,E2,chinh,1,PL,Lech day -0.42m so voi mat duong LiDAR (ground=-0.69m); da ha ve -0.69m
-1,L3,s01f13,p25,Pedestrian,C,D,2,E2,chinh,1,PL,Lech day +0.37m so voi mat duong LiDAR (ground=-1.71m); da ha ve -1.71m
-1,L3,s01f13,p26,Pedestrian,C,D,2,E3,chinh,1,PL,"Kich thuoc (1.00,0.74,1.74) ngoai nguong Pedestrian; da chinh ve (0.97,0.74,1.74)"
-1,L3,s01f13,p26,Pedestrian,C,D,2,E2,chinh,1,PL,Lech day +0.54m so voi mat duong LiDAR (ground=-1.71m); da ha ve -1.71m
-1,L3,s01f14,p6,Car,C,D,2,E2,chinh,1,PL,Lech day +1.05m so voi mat duong LiDAR (ground=-1.73m); da ha ve -1.73m
-1,L3,s01f14,p10,Cyclist,C,D,2,E2,chinh,1,PL,Lech day +0.30m so voi mat duong LiDAR (ground=-1.19m); da ha ve -1.19m
-1,L3,s01f14,p11,Car,C,D,2,E2,chinh,1,PL,Lech day +0.65m so voi mat duong LiDAR (ground=-1.74m); da ha ve -1.74m
-1,L3,s01f14,p12,Car,C,D,2,E2,chinh,1,PL,Lech day -0.33m so voi mat duong LiDAR (ground=-2.21m); da ha ve -2.21m
-1,L3,s01f14,p13,Car,C,D,2,E2,chinh,1,PL,Lech day -0.43m so voi mat duong LiDAR (ground=-0.58m); da ha ve -0.58m
-1,L3,s01f14,p14,Car,C,D,2,E2,chinh,1,PL,Lech day -0.61m so voi mat duong LiDAR (ground=-1.67m); da ha ve -1.67m
-1,L3,s01f14,p15,Car,C,D,2,E2,chinh,1,PL,Lech day +0.40m so voi mat duong LiDAR (ground=-1.76m); da ha ve -1.76m
-1,L3,s01f14,p16,Cyclist,C,D,2,E3,chinh,1,PL,"Kich thuoc (1.72,0.45,1.64) ngoai nguong Cyclist; da chinh ve (1.72,0.46,1.64)"
-1,L3,s01f14,p16,Cyclist,C,D,2,E2,chinh,1,PL,Lech day -0.46m so voi mat duong LiDAR (ground=-1.68m); da ha ve -1.68m
-1,L3,s01f14,p17,Cyclist,C,D,2,E2,chinh,1,PL,Lech day +0.78m so voi mat duong LiDAR (ground=-1.77m); da ha ve -1.77m
-1,L3,s01f14,p21,Car,C,D,2,E2,chinh,1,PL,Lech day -0.53m so voi mat duong LiDAR (ground=-0.90m); da ha ve -0.90m
-1,L3,s01f14,p23,Car,C,D,2,E6,chinh,1,PL,"Hop ma 1 diem LiDAR, lo lung +0.72m; da xoa"
-1,L3,s01f14,p26,Car,C,D,2,E3,chinh,1,PL,"Kich thuoc (3.29,1.55,1.43) ngoai nguong Car; da chinh ve (3.50,1.56,1.43)"
-1,L3,s01f14,p27,Pedestrian,C,D,2,E3,chinh,1,PL,"Kich thuoc (1.09,0.86,1.88) ngoai nguong Pedestrian; da chinh ve (0.97,0.86,1.88)"
-1,L3,s01f14,p27,Pedestrian,C,D,2,E2,chinh,1,PL,Lech day +0.71m so voi mat duong LiDAR (ground=-1.70m); da ha ve -1.70m
-1,L3,s01f14,p28,Cyclist,C,D,2,E2,chinh,1,PL,Lech day +0.39m so voi mat duong LiDAR (ground=-1.17m); da ha ve -1.17m
-1,L3,s01f15,p4,Car,C,D,2,E2,chinh,1,PL,Lech day -0.35m so voi mat duong LiDAR (ground=-1.88m); da ha ve -1.88m
-1,L3,s01f15,p6,Car,C,D,2,E2,chinh,1,PL,Lech day +1.02m so voi mat duong LiDAR (ground=-1.58m); da ha ve -1.58m
-1,L3,s01f15,p12,Car,C,D,2,E2,chinh,1,PL,Lech day +0.37m so voi mat duong LiDAR (ground=-1.37m); da ha ve -1.37m
-1,L3,s01f15,p15,Cyclist,C,D,2,E2,chinh,1,PL,Lech day -0.51m so voi mat duong LiDAR (ground=-1.04m); da ha ve -1.04m
-1,L3,s01f15,p16,Cyclist,C,D,2,E2,chinh,1,PL,Lech day +0.38m so voi mat duong LiDAR (ground=-1.04m); da ha ve -1.04m
-1,L3,s01f15,p17,Car,C,D,2,E2,chinh,1,PL,Lech day +0.48m so voi mat duong LiDAR (ground=-1.61m); da ha ve -1.61m
-1,L3,s01f15,p19,Car,C,D,2,E2,chinh,1,PL,Lech day +0.42m so voi mat duong LiDAR (ground=-0.78m); da ha ve -0.78m
-1,L3,s01f15,p20,Car,C,D,2,E2,chinh,1,PL,Lech day -0.40m so voi mat duong LiDAR (ground=-1.79m); da ha ve -1.79m
-1,L3,s01f15,p26,Car,C,D,2,E2,chinh,1,PL,Lech day +0.46m so voi mat duong LiDAR (ground=-2.11m); da ha ve -2.11m
-1,L3,s01f15,p28,Car,C,D,2,E2,chinh,1,PL,Lech day -0.31m so voi mat duong LiDAR (ground=-1.70m); da ha ve -1.70m
-1,L3,s01f16,p7,Car,C,D,2,E2,chinh,1,PL,Lech day -0.33m so voi mat duong LiDAR (ground=-1.23m); da ha ve -1.23m
-1,L3,s01f16,p8,Car,C,D,2,E2,chinh,1,PL,Lech day +0.66m so voi mat duong LiDAR (ground=-1.57m); da ha ve -1.57m
-1,L3,s01f16,p9,Cyclist,C,D,2,E2,chinh,1,PL,Lech day -0.33m so voi mat duong LiDAR (ground=-1.00m); da ha ve -1.00m
-1,L3,s01f16,p20,Cyclist,C,D,2,E2,chinh,1,PL,Lech day +1.11m so voi mat duong LiDAR (ground=-1.92m); da ha ve -1.92m
-1,L3,s01f16,p22,Cyclist,C,D,2,E2,chinh,1,PL,Lech day -0.40m so voi mat duong LiDAR (ground=-1.00m); da ha ve -1.00m
-1,L3,s01f16,p25,Pedestrian,C,D,2,E3,chinh,1,PL,"Kich thuoc (1.08,0.77,1.73) ngoai nguong Pedestrian; da chinh ve (0.97,0.77,1.73)"
-1,L3,s01f16,p26,Pedestrian,C,D,2,E2,chinh,1,PL,Lech day +0.61m so voi mat duong LiDAR (ground=-1.44m); da ha ve -1.44m
-1,L3,s01f16,p27,Car,C,D,2,E2,chinh,1,PL,Lech day -0.31m so voi mat duong LiDAR (ground=-2.05m); da ha ve -2.05m
-1,L3,s01f16,p29,Pedestrian,C,D,2,E3,chinh,1,PL,"Kich thuoc (1.08,0.61,1.82) ngoai nguong Pedestrian; da chinh ve (0.97,0.61,1.82)"
-1,L3,s01f17,p11,Car,C,D,2,E2,chinh,1,PL,Lech day +0.96m so voi mat duong LiDAR (ground=-1.43m); da ha ve -1.43m
-1,L3,s01f17,p12,Pedestrian,C,D,2,E2,chinh,1,PL,Lech day -0.57m so voi mat duong LiDAR (ground=-1.13m); da ha ve -1.13m
-1,L3,s01f17,p14,Car,C,D,2,E2,chinh,1,PL,Lech day -0.41m so voi mat duong LiDAR (ground=-1.81m); da ha ve -1.81m
-1,L3,s01f17,p16,Car,C,D,2,E2,chinh,1,PL,Lech day +0.95m so voi mat duong LiDAR (ground=-1.46m); da ha ve -1.46m
-1,L3,s01f17,p19,Car,C,D,2,E2,chinh,1,PL,Lech day -0.51m so voi mat duong LiDAR (ground=-1.07m); da ha ve -1.07m
-1,L3,s01f17,p20,Car,C,D,2,E2,chinh,1,PL,Lech day +0.93m so voi mat duong LiDAR (ground=-1.94m); da ha ve -1.94m
-1,L3,s01f17,p22,Car,C,D,2,E2,chinh,1,PL,Lech day +0.79m so voi mat duong LiDAR (ground=-1.99m); da ha ve -1.99m
-1,L3,s01f17,p23,Pedestrian,C,D,2,E2,chinh,1,PL,Lech day +0.33m so voi mat duong LiDAR (ground=-1.38m); da ha ve -1.38m
-1,L3,s01f17,p29,Cyclist,C,D,2,E2,chinh,1,PL,Lech day -0.42m so voi mat duong LiDAR (ground=-1.14m); da ha ve -1.14m
+1,L3,s01f12,p7,Car,C,D,2,E6,chinh,co,T,"Hop ma: cụm 3 điểm trên hàng cây, camera chỉ thấy hàng cây; da xoa"
+1,L3,s01f12,p11,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây bên phải, điểm cao tới 4,2 m (cây); da xoa"
+1,L3,s01f12,p12,Car,C,D,2,E6,chinh,co,PL,"Hop ma: cây trên dải phân cách, điểm cao 3,2 m, không có xe; da xoa"
+1,L3,s01f12,p13,Cyclist,C,D,2,E6,chinh,co,T,"Hop ma: thân cây bên phải, điểm cao 4,0 m; da xoa"
+1,L3,s01f12,p14,Cyclist,C,D,2,E6,chinh,co,PL,Hop ma: biển quảng cáo trạm chờ xe buýt; da xoa
+1,L3,s01f12,p16,Car,C,D,2,E6,chinh,co,T,"Hop ma: hộp trùng xe ego (0,4 m), không camera nào thấy; da xoa"
+1,L3,s01f12,p19,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: cột đèn, không có người; da xoa"
+1,L3,s01f12,p21,Cyclist,C,D,2,E6,chinh,co,T,"Hop ma: mép đường và hàng cây, không có xe đạp; da xoa"
+1,L3,s01f12,p22,Car,C,D,2,E6,chinh,co,PL,Hop ma: mặt đường trống và hàng cây (yaw 51°); da xoa
+1,L3,s01f12,p25,Cyclist,C,D,2,E6,chinh,co,PL,Hop ma: biển quảng cáo trạm chờ xe buýt; da xoa
+1,L3,s01f12,p26,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, camera trống; da xoa"
+1,L3,s01f12,p27,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, camera trống; da xoa"
+1,L3,s01f12,p28,Cyclist,C,D,2,E6,chinh,co,T,Hop ma: biển quảng cáo trạm chờ; người đứng gần là hộp p17; da xoa
+1,L3,s01f12,p29,Car,C,D,2,E6,chinh,co,PL,Hop ma: hàng cây và mặt đường trống; da xoa
+1,L3,s01f12,p32,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: mái trạm chờ và thân cây, điểm cao 4,3 m; da xoa"
+1,L3,s01f12,p33,Pedestrian,C,D,2,E6,chinh,co,PL,Hop ma: biển quảng cáo trạm chờ; người đứng gần là hộp p17; da xoa
+1,L3,s01f12,p34,Cyclist,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây, điểm cao 4,3 m; da xoa"
+1,L3,s01f12,p35,Cyclist,C,D,2,E6,chinh,co,PL,Hop ma: biển quảng cáo trạm chờ; da xoa
+1,L3,s01f13,p7,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây và mặt đường trống, điểm cao 3,9 m; da xoa"
+1,L3,s01f13,p9,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: thân cây, điểm cao 3,8 m; da xoa"
+1,L3,s01f13,p10,Car,C,D,2,E1,nang,co,PL,"Xe phia sau cung chieu, cam09 thay den pha; yaw 101 do nguoc 180 do; da xoay ve 281 do"
+1,L3,s01f13,p12,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: biển quảng cáo trạm chờ, điểm cao 4,3 m; da xoa"
+1,L3,s01f13,p13,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hộp trùng xe ego (0,9 m), không camera nào thấy; da xoa"
+1,L3,s01f13,p14,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, camera trống (yaw 181°); da xoa"
+1,L3,s01f13,p15,Car,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây, camera trống (yaw 121°); da xoa"
+1,L3,s01f13,p16,Cyclist,C,D,2,E6,chinh,co,T,"Hop ma: biển quảng cáo trạm chờ, điểm cao 4,4 m; da xoa"
+1,L3,s01f13,p18,Car,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây và tòa nhà, điểm cao 4,4 m; da xoa"
+1,L3,s01f13,p19,Car,C,D,2,E6,chinh,co,T,"Hop ma: thân cây, điểm cao 4,4 m; da xoa"
+1,L3,s01f13,p21,Car,C,D,2,E6,chinh,co,PL,Hop ma: biển quảng cáo trạm chờ (yaw 173°); da xoa
+1,L3,s01f13,p22,Car,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây tối, camera trống; da xoa"
+1,L3,s01f13,p23,Car,C,D,2,E6,chinh,co,PL,"Hop ma: trạm chờ xe buýt, điểm cao 4,5 m; da xoa"
+1,L3,s01f14,p10,Cyclist,C,D,2,E6,chinh,co,T,"Hop ma: cột và bụi cây, không có xe đạp; da xoa"
+1,L3,s01f14,p13,Car,C,D,2,E6,chinh,co,T,Hop ma: thân cây và hàng cây (yaw 171°); da xoa
+1,L3,s01f14,p14,Car,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây thấp, điểm vật chỉ cao 0,5 m; da xoa"
+1,L3,s01f14,p15,Car,C,D,2,E6,chinh,co,T,"Hop ma: hộp trùng xe ego (0,4 m), không camera nào thấy; da xoa"
+1,L3,s01f14,p17,Cyclist,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây dải phân cách (x 8,2 m), không có xe đạp; da xoa"
+1,L3,s01f14,p24,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,4 m; da xoa"
+1,L3,s01f14,p25,Car,C,D,2,E6,chinh,co,PL,"Hop ma: thân cây và hàng cây, điểm cao 4,2 m (yaw 317°); da xoa"
+1,L3,s01f14,p26,Car,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây, camera trống; da xoa"
+1,L3,s01f14,p28,Cyclist,C,D,2,E6,chinh,co,T,"Hop ma: thân cây, điểm cao 3,7 m; da xoa"
+1,L3,s01f15,p3,Car,C,D,2,E1,nang,co,PL,"Xe phia sau cung chieu, cam09 thay den pha; yaw 91 do nguoc 180 do; da xoay ve 271 do"
+1,L3,s01f15,p8,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,5 m; da xoa"
+1,L3,s01f15,p11,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,3 m; da xoa"
+1,L3,s01f15,p14,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hộp trùng xe ego (1,2 m), không camera nào thấy; da xoa"
+1,L3,s01f15,p15,Cyclist,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây, điểm cao 3,5 m; da xoa"
+1,L3,s01f15,p16,Cyclist,C,D,2,E6,chinh,co,T,"Hop ma: thân cây, điểm cao 4,2 m; da xoa"
+1,L3,s01f15,p18,Pedestrian,C,D,2,E6,chinh,co,PL,"Hop ma: cột trạm chờ, điểm cao 4,3 m; da xoa"
+1,L3,s01f15,p19,Car,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây, camera trống (yaw 165°); da xoa"
+1,L3,s01f15,p20,Car,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây dải phân cách (x 8,2 m); da xoa"
+1,L3,s01f15,p21,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,2 m; da xoa"
+1,L3,s01f15,p23,Cyclist,C,D,2,E6,chinh,co,PL,Hop ma: mặt đường trống phía trước; da xoa
+1,L3,s01f15,p24,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,5 m; da xoa"
+1,L3,s01f15,p25,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,5 m; da xoa"
+1,L3,s01f15,p28,Car,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây dải phân cách, điểm vật chỉ cao 1,1 m; da xoa"
+1,L3,s01f15,p30,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,5 m; da xoa"
+1,L3,s01f15,p31,Car,C,D,2,E6,chinh,co,PL,"Hop ma: thân cây, điểm cao 4,4 m; da xoa"
+1,L3,s01f15,p32,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,5 m (yaw 159°); da xoa"
+1,L3,s01f16,p8,Car,C,D,2,E1,nang,co,PL,"Xe phia sau cung chieu, cam09 thay den pha; yaw 90 do nguoc 180 do; da xoay ve 270 do"
+1,L3,s01f16,p9,Cyclist,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây, điểm cao 4,5 m; da xoa"
+1,L3,s01f16,p12,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,3 m; da xoa"
+1,L3,s01f16,p13,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây bên phải, camera thấy mặt đường trống; da xoa"
+1,L3,s01f16,p15,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hộp trùng xe ego (1,3 m), không camera nào thấy; da xoa"
+1,L3,s01f16,p16,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,5 m; da xoa"
+1,L3,s01f16,p18,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,4 m; da xoa"
+1,L3,s01f16,p19,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: thân cây, điểm cao 3,8 m; da xoa"
+1,L3,s01f16,p21,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 3,6 m; da xoa"
+1,L3,s01f16,p22,Cyclist,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây thấp, camera trống; da xoa"
+1,L3,s01f16,p24,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây dải phân cách (x 9,0 m); da xoa"
+1,L3,s01f16,p28,Car,C,D,2,E6,chinh,co,PL,"Hop ma: 1 điểm, khoảng trống giữa xe trước và xe buýt; da xoa"
+1,L3,s01f16,p29,Pedestrian,C,D,2,E6,chinh,co,T,"Hop ma: thành bên xe buýt, không có người; da xoa"
+1,L3,s01f17,p9,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: thân cây, điểm cao 4,4 m; da xoa"
+1,L3,s01f17,p10,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây tối, camera trống; da xoa"
+1,L3,s01f17,p13,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây và thân cây, điểm cao 4,5 m (yaw 52°); da xoa"
+1,L3,s01f17,p14,Car,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây dải phân cách (x 9,4 m), camera thấy đường trống; da xoa"
+1,L3,s01f17,p15,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,4 m; da xoa"
+1,L3,s01f17,p16,Car,C,D,2,E1,nang,co,PL,"Xe phia sau cung chieu, cam09 thay den pha; yaw 90 do nguoc 180 do; da xoay ve 270 do"
+1,L3,s01f17,p17,Pedestrian,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây và thân cây, điểm cao 4,1 m, không có người; da xoa"
+1,L3,s01f17,p20,Car,C,D,2,E6,chinh,co,T,"Hop ma: dải phân cách (x 9,5 m), không có xe (yaw 196°); da xoa"
+1,L3,s01f17,p21,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hộp trùng xe ego (1,3 m), không camera nào thấy; da xoa"
+1,L3,s01f17,p22,Car,C,D,2,E6,chinh,co,T,Hop ma: mặt đường trống trước vạch dừng; da xoa
+1,L3,s01f17,p24,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,3 m; da xoa"
+1,L3,s01f17,p25,Car,C,D,2,E6,chinh,co,PL,"Hop ma: thân cây, điểm cao 3,6 m; da xoa"
+1,L3,s01f17,p26,Cyclist,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 4,5 m; da xoa"
+1,L3,s01f17,p27,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, điểm cao 3,9 m; da xoa"
+1,L3,s01f17,p28,Car,C,D,2,E6,chinh,co,PL,"Hop ma: hàng cây, camera trống; da xoa"
+1,L3,s01f17,p29,Cyclist,C,D,2,E6,chinh,co,T,"Hop ma: hàng cây thấp, camera trống; da xoa"
+1,L3,s01f12,b1,Bus,C,D,2,E5,chinh,co,PL,"Thieu xe buyt cung chieu phia truoc (tam cach 32.8 m); cam01/cam03 thay duoi xe, LiDAR thay mat sau 2,6 m; da them hop 12,3x2,55x3,2 m"
+1,L3,s01f13,b1,Bus,C,D,2,E5,nang,co,PL,"Thieu xe buyt cung chieu phia truoc (tam cach 29.7 m); cam01/cam03 thay duoi xe, LiDAR thay mat sau 2,6 m; da them hop 12,3x2,55x3,2 m"
+1,L3,s01f14,b1,Bus,C,D,2,E5,nang,co,PL,"Thieu xe buyt cung chieu phia truoc (tam cach 29.2 m); cam01/cam03 thay duoi xe, LiDAR thay mat sau 2,6 m; da them hop 12,3x2,55x3,2 m"
+1,L3,s01f15,b1,Bus,C,D,2,E5,chinh,co,PL,"Thieu xe buyt cung chieu phia truoc (tam cach 30.0 m); cam01/cam03 thay duoi xe, LiDAR thay mat sau 2,6 m; da them hop 12,3x2,55x3,2 m"
+1,L3,s01f16,b1,Bus,C,D,2,E5,chinh,co,PL,"Thieu xe buyt cung chieu phia truoc (tam cach 30.6 m); cam01/cam03 thay duoi xe, LiDAR thay mat sau 2,6 m; da them hop 12,3x2,55x3,2 m"
+1,L3,s01f17,b1,Bus,C,D,2,E5,nang,co,PL,"Thieu xe buyt cung chieu phia truoc (tam cach 29.9 m); cam01/cam03 thay duoi xe, LiDAR thay mat sau 2,6 m; da them hop 12,3x2,55x3,2 m"

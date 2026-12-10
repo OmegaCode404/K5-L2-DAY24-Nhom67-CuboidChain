@@ -1,6 +1,9 @@
 lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
-L1,s01f02,F-001,sach,,,,,R-N67-01,"Da quet toan bo cum diem trong 50m va doi chieu camera, khong thay vat thieu hop E5",Trần Quang Vinh,,Khong phat hien E5
-L2,s01f08,F-002,sach,,,,,R-N67-01,"Da quet toan bo cum diem trong 50m va doi chieu camera, khong thay vat thieu hop E5",Trần Quang Vinh,,Khong phat hien E5
-L3,s01f15,F-003,sach,,,,,R-N67-01,"Da quet toan bo cum diem trong 50m va doi chieu camera, khong thay vat thieu hop E5",Trần Quang Vinh,,Khong phat hien E5
-L4,s01f20,F-004,sach,,,,,R-N67-01,"Da quet toan bo cum diem trong 50m va doi chieu camera, khong thay vat thieu hop E5",Trần Quang Vinh,,Khong phat hien E5
-L5,s01f26,F-005,sach,,,,,R-N67-01,"Da quet toan bo cum diem trong 50m va doi chieu camera, khong thay vat thieu hop E5",Trần Quang Vinh,,Khong phat hien E5
+L1,s01f05,,khong_phat_hien,,,,,,,Trần Quang Vinh,,Xem du 7 camera va doi chieu cum diem LiDAR trong 50 m; khong thay vat thieu hop
+L2,s01f11,,khong_phat_hien,,,,,,,Trần Quang Vinh,,Nguoi dung cho o tram xe buyt (14 m) da co hop n1 sau luot K1 vong 2; khong con vat thieu hop
+L2,s01f10,,khong_phat_hien,,,,,,,Trần Quang Vinh,,Xe buyt phia truoc (46 m) va nguoi o tram cho (25 m) da co hop sau luot K1 vong 2; khong con vat thieu hop
+L3,s01f17,,khong_phat_hien,,,,,,,Trần Quang Vinh,,Xe buyt phia truoc da co hop b1; khong thay vat thieu hop trong 50 m
+L3,s01f15,,khong_phat_hien,,,,,,,Trần Quang Vinh,,Nguoi o tram cho phia sau (23 m) da co hop n1 va xe buyt b1 sau luot K2 vong 2; khong con vat thieu hop
+L4,s01f22,F01,cho_phan_xu,Pedestrian,33.4,E5,chinh,R-N67-01,"cam01/cam03 thay nguoi dung sau hang cay canh tu dien (x -12,1 y -31,1); LiDAR chi 3-5 diem vi hang cay che (LOW_VISIBILITY), cung nguoi voi 28295/28296 o f23",Trần Quang Vinh,,"Duoi 5 diem, phu thuoc de xuat DX-01 dang cho duyet; chuyen phan xu"
+L5,s01f27,F02,xac_minh,Pedestrian,14.6,E5,nang,R-N67-01,"cam01/cam07 thay 2 nguoi dung sau hang xe dap cong cong ben phai (x -9,3 y -11,3); LiDAR 201 diem cao 1,9 m, khong nam trong hop nao",Trần Quang Vinh,,Nguoi thu nhat
+L5,s01f27,F03,xac_minh,Pedestrian,14.6,E5,nang,R-N67-01,"Cung cum diem voi F02 (rong 1,5 m, hai dau nguoi tach rieng tren cam01)",Trần Quang Vinh,,"Nguoi thu hai; hai hop Car 26524/26526 gan do nam tren bai xe dap, can xem lai"
