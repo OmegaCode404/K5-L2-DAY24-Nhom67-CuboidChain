@@ -7,3 +7,32 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L4,s01f22,28264,Car,D,E,2,E2,chinh,1,T,"Lech day -0.41m so voi mat duong LiDAR (day=-1.87m, ground=-1.46m); da ha ve -1.46m"
 1,L4,s01f23,28282,Car,D,E,2,E2,chinh,1,T,"Lech day -0.93m so voi mat duong LiDAR (day=-1.89m, ground=-0.96m); da ha ve -0.96m"
 1,L4,s01f23,28283,Car,D,E,2,E2,chinh,1,T,"Lech day +0.34m so voi mat duong LiDAR (day=-1.23m, ground=-1.57m); da ha ve -1.57m"
+1,L2,s01f06,27773,Cyclist,B,C,2,E6,chinh,co,T,Xoa box xe dap gan nham khop vat that
+1,L2,s01f06,27792,Cyclist,B,C,2,E6,chinh,co,T,Xoa box xe dap gan nham khop vat that
+1,L2,s01f06,27800,Pedestrian,B,C,2,E6,chinh,co,T,Xoa box ma khong khop vat that
+1,L2,s01f07,27831,Pedestrian,B,C,2,E6,chinh,co,T,Xoa box ma khong khop vat that
+1,L2,s01f08,27852,Car,B,C,2,E6,chinh,co,T,Xoa box o to gan nham khop vat that
+1,L2,s01f09,27871,Car,B,C,2,E6,chinh,co,T,Xoa box o to gan nham khop vat that
+1,L2,s01f09,27882,Pedestrian,B,C,2,E6,chinh,co,T,Xoa box ma khong khop vat that
+1,L2,s01f10,27917,Car,B,C,2,E6,chinh,co,T,Xoa box o to gan nham khop vat that
+1,L2,s01f10,27925,Cyclist,B,C,2,E6,chinh,co,T,Xoa box xe dap gan nham khop vat that
+1,L2,s01f06,,Cyclist,B,C,2,E5,chinh,co,T,Danh thieu box xe dap (K1 them id 27972)
+1,L2,s01f06,,Cyclist,B,C,2,E5,chinh,co,T,Danh thieu box xe dap (K1 them id 27973)
+1,L2,s01f07,,Cyclist,B,C,2,E5,chinh,co,T,Danh thieu box xe dap (K1 them id 27974)
+1,L2,s01f07,,Cyclist,B,C,2,E5,chinh,co,T,Danh thieu box xe dap (K1 them id 27975)
+1,L2,s01f08,,Car,B,C,2,E5,chinh,co,T,Danh thieu box o to (K1 them id 27976)
+1,L2,s01f08,,Car,B,C,2,E5,chinh,co,T,Danh thieu box o to (K1 them id 27977)
+1,L2,s01f08,,Cyclist,B,C,2,E5,chinh,co,T,Danh thieu box xe dap (K1 them id 27978)
+1,L2,s01f08,,Cyclist,B,C,2,E5,chinh,co,T,Danh thieu box xe dap (K1 them id 27979)
+1,L2,s01f09,,Car,B,C,2,E5,chinh,co,T,Danh thieu box o to (K1 them id 27980)
+1,L2,s01f07,27807,Car,B,C,2,E1,nang,co,T,Nguoc dau 179 deg; sua huong o to (kich thuoc lech 21%)
+1,L2,s01f07,27810,Car,B,C,2,E2,chinh,co,T,Lech day 0.46m (>0.30m); tam lech 0.31m va kich thuoc 21%
+1,L2,s01f09,27868,Car,B,C,2,E1,nang,co,T,Nguoc dau 179 deg; sua huong o to
+1,L2,s01f09,27874,Car,B,C,2,E1,nang,co,T,Nguoc dau 178 deg; sua huong o to
+1,L2,s01f09,27881,Car,B,C,2,E1,nang,co,T,Nguoc dau 171 deg; sua huong o to
+1,L2,s01f10,27901,Car,B,C,2,E1,nang,co,T,Nguoc dau 175 deg; sua huong o to
+1,L2,s01f11,27948,Car,B,D,3,E6,chinh,co,T,Xoa box o to con sot sau K1
+1,L2,s01f11,27949,Pedestrian,B,D,3,E6,chinh,co,T,Xoa box ma con sot sau K1
+1,L2,s01f11,,Bus,B,D,3,E5,nang,co,T,Thieu box xe bus (K2 them id 27981)
+1,L2,s01f11,27955,Pedestrian,B,D,3,E1,nang,co,T,Nguoc dau 174 deg con sot sau K1
+
